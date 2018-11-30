@@ -18,7 +18,7 @@ To use a Java 11 compatible release using Maven, you need to have the following 
 ## Releases
 
 To get the latest Java 8 compatible release using Gradle, you have to use the following in your `build.gradle` file:
-```groovy
+```gradle
 repositories {
     jcenter()
 }
@@ -29,7 +29,9 @@ dependencies {
 ```
 Note that this will always fetch the latest available version which may break your code.
 To only use a certain version, replace `latest.release` with a version, like this:
-```groovy
+```gradle
+implementation 'de.kaleidox:crystalshard-java8:0.11.1'
+```
 
 ## Snapshots
 
