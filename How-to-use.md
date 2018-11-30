@@ -27,7 +27,9 @@ dependencies {
     implementation 'de.kaleidox:crystalshard-java8:latest.release'
 }
 ```
-If you instead prefer to use the latest Java 11 compatible version, replace `crystalshard-java8` with `crystalshard-java11`.
+Note that this will always fetch the latest available version which may break your code.
+To only use a certain version, replace `latest.release` with a version, like this:
+```groovy
 
 ## Snapshots
 
